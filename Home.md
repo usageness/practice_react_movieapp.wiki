@@ -1,1 +1,22 @@
-Welcome to the practice_react_movieapp wiki!
+> 강의를 들으며 이곳에 내용을 정리합니다.
+
+1. [Orientation](https://github.com/kyr9389/practice_react_movieapp/wiki/Orientation)
+2. [What are we building](https://github.com/kyr9389/practice_react_movieapp/wiki/What-are-we-building)
+3. Introduction to Create React App
+4. Hello World with React and CRA
+5. Creation React Components with JSX
+6. Data flow with Props
+7. List with .map
+8. Validation Props with Prop Types
+9. Component Lifecycle
+10. Thinking in React Component State
+11. Practicing this setState
+12. Loading states
+13. Smart vs Dumb Components
+14. AJAX on React
+15. Promises
+16. Async Await
+17. Updating Movie : Component
+18. CSS for Moive
+19. Building for Production
+20. The END!
