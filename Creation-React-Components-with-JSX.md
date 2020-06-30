@@ -1,4 +1,4 @@
-Component & JSX
+## Component & JSX
 - 가장 먼저 필요한 요소에 따라 컴포넌트를 지정한다.
 - 모든 컴포넌트는 render function을 가지고 있다. (출력, return)
 - 렌더링을 마친 소스들은 public -> index.html 로 보내준다
