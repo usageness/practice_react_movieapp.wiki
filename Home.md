@@ -2,7 +2,7 @@
 
 1. [Orientation](https://github.com/kyr9389/practice_react_movieapp/wiki/Orientation)
 2. [What are we building](https://github.com/kyr9389/practice_react_movieapp/wiki/What-are-we-building)
-3. Introduction to Create React App
+3. [Introduction to Create React App](https://github.com/kyr9389/practice_react_movieapp/wiki/Introduction-to-Create-React-App)
 4. Hello World with React and CRA
 5. Creation React Components with JSX
 6. Data flow with Props
