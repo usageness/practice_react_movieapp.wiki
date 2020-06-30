@@ -5,7 +5,7 @@
 3. [Introduction to Create React App](https://github.com/kyr9389/practice_react_movieapp/wiki/Introduction-to-Create-React-App)
 4. [Hello World with React and CRA](https://github.com/kyr9389/practice_react_movieapp/wiki/Hello-World-with-React-and-CRA)
 5. [Creation React Components with JSX](https://github.com/kyr9389/practice_react_movieapp/wiki/Creation-React-Components-with-JSX)
-6. Data flow with Props
+6. [Data flow with Props](https://github.com/kyr9389/practice_react_movieapp/wiki/Data-flow-with-Props)
 7. List with .map
 8. Validation Props with Prop Types
 9. Component Lifecycle
