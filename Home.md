@@ -9,7 +9,7 @@
 7. [List with .map](https://github.com/kyr9389/practice_react_movieapp/wiki/List-with-.map)
 8. [Validation Props with Prop Types](https://github.com/kyr9389/practice_react_movieapp/wiki/Validation-Props-with-Prop-Types)
 9. [Component Lifecycle](https://github.com/kyr9389/practice_react_movieapp/wiki/Component-Lifecycle)
-10. Thinking in React Component State
+10. [Thinking in React Component State](https://github.com/kyr9389/practice_react_movieapp/wiki/Thinking-in-React-Component-State)
 11. Practicing this setState
 12. Loading states
 13. Smart vs Dumb Components
