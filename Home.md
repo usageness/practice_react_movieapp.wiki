@@ -11,7 +11,7 @@
 9. [Component Lifecycle](https://github.com/kyr9389/practice_react_movieapp/wiki/Component-Lifecycle)
 10. [Thinking in React Component State](https://github.com/kyr9389/practice_react_movieapp/wiki/Thinking-in-React-Component-State)
 11. [Practicing this setState](https://github.com/kyr9389/practice_react_movieapp/wiki/Practicing-this-setState)
-12. Loading states
+12. [Loading states](https://github.com/kyr9389/practice_react_movieapp/wiki/Loading-states)
 13. Smart vs Dumb Components
 14. AJAX on React
 15. Promises
