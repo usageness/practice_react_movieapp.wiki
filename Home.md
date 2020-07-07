@@ -13,7 +13,7 @@
 11. [Practicing this setState](https://github.com/kyr9389/practice_react_movieapp/wiki/Practicing-this-setState)
 12. [Loading states](https://github.com/kyr9389/practice_react_movieapp/wiki/Loading-states)
 13. [Smart vs Dumb Components](https://github.com/kyr9389/practice_react_movieapp/wiki/Smart-vs-Dumb-Components)
-14. AJAX on React
+14. [AJAX on React](https://github.com/kyr9389/practice_react_movieapp/wiki/AJAX-on-React)
 15. Promises
 16. Async Await
 17. Updating Movie : Component
