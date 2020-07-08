@@ -6,8 +6,9 @@
 
 ```
 componentDidMount() {
-        fetch('https://yts.mx/api/v2/list_movies.json')
-            .then(response => console.log(response))
+        fetch('https://yts.mx/api/v2/list_movies.json?sort_by=like_count')
+            .then(response => response.json())
+            .then(json => console.log(json))
             .catch(err => console.log(err))
     }
 ```
