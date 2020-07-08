@@ -16,7 +16,7 @@
 14. [AJAX on React](https://github.com/kyr9389/practice_react_movieapp/wiki/AJAX-on-React)
 15. [Promises](https://github.com/kyr9389/practice_react_movieapp/wiki/Promises)
 16. [Async Await](https://github.com/kyr9389/practice_react_movieapp/wiki/Async-Await)
-17. Updating Movie : Component
+17. [Updating Movie : Component](https://github.com/kyr9389/practice_react_movieapp/wiki/Updating-Movie-:-Component)
 18. CSS for Moive
 19. Building for Production
 20. The END!
