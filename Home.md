@@ -15,7 +15,7 @@
 13. [Smart vs Dumb Components](https://github.com/kyr9389/practice_react_movieapp/wiki/Smart-vs-Dumb-Components)
 14. [AJAX on React](https://github.com/kyr9389/practice_react_movieapp/wiki/AJAX-on-React)
 15. [Promises](https://github.com/kyr9389/practice_react_movieapp/wiki/Promises)
-16. Async Await
+16. [Async Await](https://github.com/kyr9389/practice_react_movieapp/wiki/Async-Await)
 17. Updating Movie : Component
 18. CSS for Moive
 19. Building for Production
