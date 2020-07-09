@@ -18,5 +18,5 @@
 16. [Async Await](https://github.com/kyr9389/practice_react_movieapp/wiki/Async-Await)
 17. [Updating Movie : Component](https://github.com/kyr9389/practice_react_movieapp/wiki/Updating-Movie-:-Component)
 18. [CSS for Movie](https://github.com/kyr9389/practice_react_movieapp/wiki/CSS-for-Movie)
-19. Building for Production
-20. The END!
+19. [Building for Production](https://github.com/kyr9389/practice_react_movieapp/wiki/Building-for-Production)
+20. **The END!**
